@@ -1,0 +1,15 @@
+[project]
+name = "todo-mcp-server"
+version = "1.0.0"
+description = "A simple MCP server for managing TODO tasks"
+requires-python = ">=3.10"
+dependencies = [
+    "mcp>=0.9.1",
+]
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project.scripts]
+todo-server = "server:main"
